@@ -9,7 +9,7 @@ It is intended to be compatible with [http://querybuilder.js.org/](http://queryb
 **Source Code C#**
 ```sh
 Solver Solver = new Solver();
-string Return = Solver.Solve("TRUE AND FALSE", null);
+string Return = Solver.Solve("TRUE AND FALSE");
 ```
 **Result**
 ```sh
@@ -24,7 +24,7 @@ string Return = Solver.Solve("TRUE AND FALSE", null);
 **Source Code C#**
 ```sh
 Solver Solver = new Solver();
-string Return = Solver.Solve("('My Test String'='My Test String') AND (999=999) AND TRUE", null);
+string Return = Solver.Solve("('My Test String'='My Test String') AND (999=999) AND TRUE");
 ```
 **Result**
 ```sh
@@ -52,7 +52,7 @@ string Return = Solver.Solve("('My Test String'='My Test String') AND (999=999) 
 **Source Code C#**
 ```sh
 Solver Solver = new Solver();
-string Return = Solver.Solve("(100*100)*-1", null);
+string Return = Solver.Solve("(100*100)*-1");
 ```
 **Result**
 ```sh
