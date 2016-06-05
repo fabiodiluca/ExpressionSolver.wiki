@@ -2,9 +2,10 @@
 ## ExpressionSolver is a .NET C# logical expression solver with a sql like syntax.
 
 You pass a logical expression or a numeric and then you get it back resolved!
-It is intended to be compatible with [http://querybuilder.js.org/](http://querybuilder.js.org/)  sql expression generator.
 
-### Example1:
+It is intended to be compatible with [http://querybuilder.js.org/](http://querybuilder.js.org/) combined with a sql expression plugin generator (see [http://querybuilder.js.org/demo.html](http://querybuilder.js.org/demo.html) Import/Export example.
+
+### Example1: Simplest logical test
 
 **Source Code C#**
 ```sh
@@ -20,7 +21,7 @@ string Return = Solver.Solve("TRUE AND FALSE");
 ***
 
 
-### Example2:
+### Example2: Equal operators comparisons
 **Source Code C#**
 ```sh
 Solver Solver = new Solver();
@@ -48,7 +49,7 @@ string Return = Solver.Solve("('My Test String'='My Test String') AND (999=999) 
 
 ***
 
-### Example 3:
+### Example 3: Simple Math
 **Source Code C#**
 ```sh
 Solver Solver = new Solver();
