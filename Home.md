@@ -18,10 +18,14 @@ string Return = Solver.Solve("TRUE AND FALSE");
 ```sh
 	Expression: TRUE AND FALSE
 	Return: FALSE
+        Log:
+        Current expression: TRUE AND FALSE
+        Solving Primary Member: TRUE AND FALSE
+        Result: FALSE
+         ( 0ms )
 ```
 
 ***
-
 
 ### Example2: Equal operator comparisons
 **Source Code C#**
@@ -36,17 +40,17 @@ string Return = Solver.Solve("('My Test String'='My Test String') AND (999=999) 
 	Log:
 	('My Test String'='My Test String') AND (999=999) AND TRUE
 	Solving ('My Test String'='My Test String')
-	Solving: 'My Test String'='My Test String'
-	TRUE  AND (999=999) AND TRUE
+	Solving Primary Member: 'My Test String'='My Test String'
+	Current expression: TRUE  AND (999=999) AND TRUE
 	TRUE  AND (999=999) AND TRUE
 	Solving (999=999)
-	Solving: 999=999
-	TRUE  AND TRUE  AND TRUE
-	TRUE  AND TRUE  AND TRUE
-	Solving: TRUE  AND TRUE
-	Solving: TRUE  AND TRUE
+	Solving Primary Member: 999=999
+	Current expression: TRUE  AND TRUE  AND TRUE
+	Current expression: TRUE  AND TRUE  AND TRUE
+	Solving Primary Member: TRUE  AND TRUE
+	Solving Primary Member: TRUE  AND TRUE
 	Result: TRUE
-	 ( 0ms )
+	( 1ms )
 ```
 
 ***
@@ -64,12 +68,12 @@ string Return = Solver.Solve("(100*100)*-1");
 	Log:
 	(100*100)*-1
 	Solving (100*100)
-	Solving: 100*100
-	10000 *-1
-	10000 *-1
-	Solving: 10000 *-1
+	Solving Primary Member: 100*100
+	Current expression: 10000 *-1
+	Current expression: 10000 *-1
+	Solving Primary Member: 10000 *-1
 	Result: -10000
-	 ( 1ms )
+	( 0ms )
 ```
 
 ***
