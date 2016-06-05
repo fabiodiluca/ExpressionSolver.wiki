@@ -1,5 +1,5 @@
 # Overview
-## ExpressionSolver is a .NET C# logical expression solver with a sql like synthax.
+## ExpressionSolver is a .NET C# logical expression solver with a sql like syntax.
 
 You pass a logical expression or a numeric and then you get it back resolved!
 It is intended to be compatible with [http://querybuilder.js.org/](http://querybuilder.js.org/)  sql expression generator.
