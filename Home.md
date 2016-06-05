@@ -100,4 +100,4 @@ string Return = Solver.Solve("(MY_VARIABLE IN ('A','B','INSIDE','D'))");
 ***
 
 # More Examples
-See 'ExpressionSolverExample' project and unit test project for more examples, you can even pass parameters and work with variables!
+See 'ExpressionSolverExample' project and unit test project for more examples.
