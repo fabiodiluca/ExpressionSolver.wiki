@@ -1,18 +1,18 @@
 # ExpressionSolver
-## An logical expression solver with a sql like synthax.
+## An C# logical expression solver with a sql like synthax.
 
 You pass a logical expression or a numeric and then you get it back resolved!
 It is intended to be compatible with [http://querybuilder.js.org/](http://querybuilder.js.org/)  sql expression generator.
 
 ### Example1:
-	Expression:TRUE AND FALSE
-	Return: FALSE
+	**Expression:**TRUE AND FALSE
+	**Return:** FALSE
 
 
 ### Example2:
-	Expression: ('My Test String'='My Test String') AND (999=999) AND TRUE
-	Return: TRUE
-	Log:
+	**Expression:** ('My Test String'='My Test String') AND (999=999) AND TRUE
+	**Return:** TRUE
+	**Log:**
 	('My Test String'='My Test String') AND (999=999) AND TRUE
 	Solving ('My Test String'='My Test String')
 	Solving: 'My Test String'='My Test String'
@@ -28,9 +28,9 @@ It is intended to be compatible with [http://querybuilder.js.org/](http://queryb
 	 ( 0ms )
 
 ### Example 3:
-	Expression: (100*100)*-1
-	Return: -10000
-	Log:
+	**Expression:** (100*100)*-1
+	**Return:** -10000
+	**Log:**
 	(100*100)*-1
 	Solving (100*100)
 	Solving: 100*100
