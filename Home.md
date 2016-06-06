@@ -83,7 +83,7 @@ string Return = Solver.Solve("(100*100)*-1");
 ```sh
 Dictionary<string, string> Variables = new Dictionary<string, string>();
 Variables.Add("MY_VARIABLE", "'INSIDE'");
-string Return = Solver.Solve("(MY_VARIABLE IN ('A','B','INSIDE','D'))");
+string Return = Solver.Solve("(MY_VARIABLE IN ('A','B','INSIDE','D'))",Variables);
 ```
 **Result**
 ```sh
